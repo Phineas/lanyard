@@ -447,3 +447,4 @@ Below is a curated selection of websites using Lanyard right now, check them out
 - [zeusgmj.com](https://zeusgmj.com)
 - [akryst.moe](https://akryst.moe)
 - [milproject.xyz](https://milproject.xyz)
+- [leonards.sh](https://leonards.sh)
